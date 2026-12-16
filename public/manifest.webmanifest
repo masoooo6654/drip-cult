@@ -1,0 +1,17 @@
+{
+  "name": "DRIP CULT Fashion Store",
+  "short_name": "DRIP CULT",
+  "description": "DRIP CULT luxury fashion store",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#f5f2ec",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
